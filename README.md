@@ -1,1 +1,3 @@
 # Differential-Expression-Analysis-and-COG-Annotation-for-Transcriptomic-Data
+
+The purpose of this code is to make more specific dataframes from transcriptomic data that has been pre prosessed with DESEQ2 in R. The goals of this code are to filter through all datasets for genes that meet a specific differential expression cutoff and assocciate all genes with the corresponding Center of Orthologous Genes Database (COG) ID's. Assigning each gene with a COG ID is useful as this will allow for specific downstream analyses to occur with particular gene functions. For example, in this code, we see filtering for COG ID's associated with transporter funciton. 
